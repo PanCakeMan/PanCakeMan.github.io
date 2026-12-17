@@ -12,3 +12,6 @@ end
 gem 'github-pages'
 gem 'connection_pool', '2.5.0'
 gem 'ffi', '~> 1.15.5'
+
+# Windows needs bundled timezone data
+gem 'tzinfo-data', platforms: [:windows, :jruby]
